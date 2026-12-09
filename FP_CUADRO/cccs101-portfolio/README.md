@@ -38,8 +38,6 @@ The website presents my background as a Bachelor of Science in Computer Science 
 ```text
 cccs101-portfolio/
 │
-├── assets/
-│
 ├── css/
 │   └── style.css
 │
@@ -83,10 +81,10 @@ The website was evaluated through the following checks:
 
 ## Developer
 
-**Kristine Mae S. Cuadro**  
-Bachelor of Science in Computer Science  
-Camarines Sur Polytechnic Colleges  
-CCCS 101 - Introduction to Computing
+- **Kristine Mae S. Cuadro**
+- Bachelor of Science in Computer Science
+- Camarines Sur Polytechnic Colleges
+- CCCS 101 - Introduction to Computing
 
 ---
 
