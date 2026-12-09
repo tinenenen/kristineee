@@ -34,7 +34,7 @@ jobs:
       - name: Upload portfolio files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: FP_CUADRO
+          path: FP_CUADRO/cccs101-portfolio
 
       - name: Deploy to GitHub Pages
         id: deployment
