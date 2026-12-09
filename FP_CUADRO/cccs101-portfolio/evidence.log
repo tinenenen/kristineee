@@ -1,0 +1,90 @@
+# Evidence Log
+## CCCS 101 Student E-Portfolio
+
+**Developer:** Kristine Mae S. Cuadro  
+**Course:** CCCS 101 – Introduction to Computing  
+**Institution:** Camarines Sur Polytechnic Colleges
+
+---
+
+## 1. HTML Validation Evidence
+
+**Folder:** `evidence/html-validation/`
+
+This folder contains screenshots of the W3C HTML validation results for all six webpages.
+
+| Screenshot | Description |
+|---|---|
+| index-validation.png | HTML validation result for the homepage |
+| about-validation.png | HTML validation result for the About page |
+| projects-validation.png | HTML validation result for the Projects page |
+| domains-validation.png | HTML validation result for the Domains page |
+| reflections-validation.png | HTML validation result for the Reflections page |
+| contact-validation.png | HTML validation result for the Contact page |
+
+**Purpose:** To demonstrate that the webpages were checked for HTML errors using the W3C Markup Validation Service.
+
+## 2. CSS Validation Evidence
+
+**Folder:** `evidence/css-validation/`
+
+| Screenshot | Description |
+|---|---|
+| css-validation.png | W3C CSS validation result for the main stylesheet |
+
+**Purpose:** To demonstrate that the website's CSS stylesheet was checked using the W3C CSS Validation Service.
+
+## 3. Responsive Testing Evidence
+
+**Folder:** `evidence/responsive-testing/`
+
+| Screenshot | Screen Size | Description |
+|---|---:|---|
+| desktop-1280.png | 1280px | Desktop layout |
+| tablet-768.png | 768px | Tablet layout |
+| mobile-375.png | 375px | Mobile layout |
+| mobile-320.png | 320px | Small mobile layout |
+
+**Purpose:** To demonstrate that the website layout was tested on different screen sizes to check readability, navigation, content arrangement, and horizontal overflow.
+
+## 4. Lighthouse Audit Evidence
+
+**Folder:** `evidence/lighthouse-reports/`
+
+| Screenshot | Description |
+|---|---|
+| index-lighthouse.png | Lighthouse audit for the homepage |
+| about-lighthouse.png | Lighthouse audit for the About page |
+| projects-lighthouse.png | Lighthouse audit for the Projects page |
+| domains-lighthouse.png | Lighthouse audit for the Domains page |
+| reflections-lighthouse.png | Lighthouse audit for the Reflections page |
+| contact-lighthouse.png | Lighthouse audit for the Contact page |
+
+**Reported Lighthouse Scores:**
+
+| Category | Score |
+|---|---:|
+| Performance | 100 |
+| Accessibility | 100 |
+| Best Practices | 96 |
+| SEO | 90 |
+
+*Note: The scores above should be confirmed for each individual page before being recorded as final results.*
+
+**Purpose:** To document the website's Lighthouse audit results and evaluate its performance, accessibility, best practices, and search engine optimization.
+
+## 5. Peer Review Evidence
+
+**Folder:** `evidence/peer-review/`
+
+This folder is reserved for peer feedback, review notes, and screenshots or records of improvements made based on actual feedback.
+
+Purpose: To document feedback received during the evaluation of the website and the improvements implemented.
+
+---
+
+## Overall Evidence Summary
+
+The evidence folder organizes the testing records and supporting screenshots collected during the development and evaluation of the CCCS 101 Student E-Portfolio.
+
+These records help demonstrate the website's validation, responsiveness, accessibility, and overall quality.
