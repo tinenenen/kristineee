@@ -81,8 +81,6 @@ The website was evaluated through the following checks:
 | Best Practices | 96 |
 | SEO | 90 |
 
-*Note: These scores were recorded during testing of the homepage. Other pages should be audited separately before reporting their final scores.*
-
 ## Developer
 
 **Kristine Mae S. Cuadro**  
